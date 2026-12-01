@@ -30,6 +30,12 @@
   .cta { display: inline-block; background: #e8590c; color: #fff; font-weight: 700; text-decoration: none; padding: 13px 26px; border-radius: 10px; margin-top: 10px; }
   .cta.green { background: #0f3d2e; }
   .note { font-size: 13px; color: #5a6b62; margin-top: 10px; }
+  .form label { display: block; font-weight: 700; font-size: 14px; margin: 14px 0 5px; }
+  .form input, .form textarea { width: 100%; box-sizing: border-box; border: 1px solid #cfc8b8; border-radius: 10px; padding: 11px 12px; font-size: 15px; font-family: inherit; background: #fff; color: #1c2b24; }
+  .form input:focus, .form textarea:focus { outline: 2px solid #f5c542; border-color: #0f3d2e; }
+  .form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .form button { display: inline-block; background: #e8590c; color: #fff; font-weight: 700; font-size: 16px; border: none; padding: 13px 26px; border-radius: 10px; margin-top: 16px; cursor: pointer; }
+  @media (max-width: 600px) { .form .row { grid-template-columns: 1fr; } }
   .band { background: #0f3d2e; color: #fff; border-radius: 14px; padding: 20px 24px; margin: 26px 0; font-size: 15px; line-height: 1.9; }
   .band b { color: #f5c542; }
   .faq p { margin-bottom: 16px; }
@@ -72,7 +78,41 @@
     </ul>
     <div class="price">69 € HT <small>/ pièce — tarifs dégressifs dès 10 pièces</small></div>
     <p><b>Commandez avant le 12 décembre : livré avant Noël, garanti.</b></p>
-    <a class="cta" href="mailto:dieukilonga84@gmail.com?subject=Devis%20%E2%80%94%20Tumbler%20isotherme%2040%20oz%20(No%C3%ABl%202026)&amp;body=Bonjour%2C%0A%0AJe%20souhaite%20un%20devis%20pour%20le%20tumbler%20isotherme%2040%20oz.%0A%0AQuantit%C3%A9%20souhait%C3%A9e%20%3A%20%0AEntreprise%20%3A%20%0AAdresse%20de%20livraison%20%3A%20%0A%0AMerci%20!">Demander un devis →</a>
+    <form class="form" action="https://formsubmit.co/dieukilonga84@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Devis — Tumbler isotherme 40 oz (Noël 2026)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://proteinplatekitchen.github.io/benis-service-b2b/merci.html">
+      <input type="hidden" name="_autoresponse" value="Bonjour, merci pour votre demande de devis pour le tumbler isotherme 40 oz. Nous revenons vers vous sous 24 h ouvrées avec votre devis. — Benis-service, Dakar">
+      <input type="text" name="_honey" style="display:none">
+      <div class="row">
+        <div>
+          <label for="entreprise">Entreprise *</label>
+          <input id="entreprise" type="text" name="Entreprise" required>
+        </div>
+        <div>
+          <label for="nom">Nom et prénom *</label>
+          <input id="nom" type="text" name="Nom" required>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label for="email">E-mail professionnel *</label>
+          <input id="email" type="email" name="email" required>
+        </div>
+        <div>
+          <label for="tel">Téléphone</label>
+          <input id="tel" type="tel" name="Téléphone">
+        </div>
+      </div>
+      <label for="quantite">Quantité souhaitée *</label>
+      <input id="quantite" type="number" name="Quantité" min="1" placeholder="ex. 25" required>
+      <label for="adresse">Adresse de livraison *</label>
+      <textarea id="adresse" name="Adresse de livraison" rows="2" required></textarea>
+      <label for="message">Message (optionnel)</label>
+      <textarea id="message" name="Message" rows="2" placeholder="Logo à ajouter, date souhaitée, question…"></textarea>
+      <button type="submit">Envoyer ma demande de devis →</button>
+    </form>
     <p class="note">Paiement par virement SEPA ou PayPal. Facture pro fournie.</p>
   </div>
 </section>
